@@ -1,11 +1,6 @@
-"""Symmetric pure-strategy Nash equilibria in the noisy QVD.
+# Symmetric pure-strategy Nash equilibria in the noisy QVD.
+# Noise is identical, independent, local, and acts between J and the strategies.
 
-Noise is identical, independent, local, and acts between J and the strategies.
-Run with: python qvd_multistart.py
-Dependencies: numpy, scipy
-Edit the configuration in main() to choose structured and/or multistart searches.
-All reported equilibria are numerical checks of unrestricted unilateral deviations.
-"""
 
 import csv
 from fractions import Fraction
